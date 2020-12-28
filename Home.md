@@ -2,4 +2,4 @@ Welcome to the TypeRight wiki!
 
 
 
-[MVP List]()
+[MVP List](https://github.com/hiendbui/TypeRight/wiki/MVP-list)
