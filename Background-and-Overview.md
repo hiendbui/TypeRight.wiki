@@ -1,1 +1,1 @@
-Background and Overview
+TypeRight is a platform for users to practice their typing and upload their own texts/articles, which allows users to cultivate a library of texts as they watch their typing speed and accuracy improve. TypeRight has a data dashboard where users can see their improvement over time. As a bonus feature, TypeRight includes a social network, where you can see friends' libraries and typing stats.
