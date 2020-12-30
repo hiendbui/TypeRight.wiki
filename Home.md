@@ -1,5 +1,6 @@
 Welcome to the TypeRight wiki!
 
+[TypeRight Live](https://typerighter.herokuapp.com/)
 
 * [Background and Overview](https://github.com/hiendbui/TypeRight/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/hiendbui/TypeRight/wiki/Functionality-and-MVP)
